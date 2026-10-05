@@ -247,35 +247,35 @@ def pagina_inicio():
 # =====================================================================
 paginas = {
     "2. 📋 CADASTROS": [
-        st.Page("pages/professores.py", title="2.1 👨‍🏫 Professores", icon="👨‍🏫"),
-        st.Page("pages/componentes.py", title="2.2 📚 Componentes", icon="📚"),
-        st.Page("pages/turmas.py", title="2.3 🏫 Turmas", icon="🏫"),
-        st.Page("pages/matriz.py", title="2.4 📖 Matriz Curricular", icon="📖"),
-        st.Page("pages/atribuicoes.py", title="2.5 🔗 Atribuições", icon="🔗"),
+        st.Page("pages/professores.py", title="2.1 - Professores", icon="👨‍🏫"),
+        st.Page("pages/componentes.py", title="2.2 - Componentes", icon="📚"),
+        st.Page("pages/turmas.py", title="2.3 - Turmas", icon="🏫"),
+        st.Page("pages/matriz.py", title="2.4 - Matriz Curricular", icon="📖"),
+        st.Page("pages/atribuicoes.py", title="2.5 - Atribuições", icon="🔗"),
     ],
     "3. 🎯 GRADE HORÁRIA": [
-        st.Page("pages/disponibilidade.py", title="3.1 🚫 Disponibilidade", icon="🚫"),
-        st.Page("pages/gerar.py", title="3.2 🎯 Gerar Grade", icon="🎯"),
-        st.Page("pages/exportar_grade.py", title="3.3 📄 Exportar Grade", icon="📄"),
-        st.Page("pages/pendencias.py", title="3.4 📊 Pendências", icon="📊"),
-        st.Page("pages/meu_horario.py", title="3.5 📅 Meu Horário", icon="📅"),
+        st.Page("pages/disponibilidade.py", title="3.1 - Disponibilidade", icon="🚫"),
+        st.Page("pages/gerar.py", title="3.2 - Gerar Grade", icon="🎯"),
+        st.Page("pages/exportar_grade.py", title="3.3 - Exportar Grade", icon="📄"),
+        st.Page("pages/pendencias.py", title="3.4 - Pendências", icon="📊"),
+        st.Page("pages/meu_horario.py", title="3.5 - Meu Horário", icon="📅"),
     ],
     "4. 📱 EXTRAS": [
-        st.Page("pages/qr_codes.py", title="4.1 📱 QR Codes", icon="📱"),
+        st.Page("pages/qr_codes.py", title="4.1 - QR Codes", icon="📱"),
     ],
     "5. ⚙️ ADMINISTRAÇÃO": [
-        st.Page("pages/gerenciar_anos.py", title="5.1 🗓️ Gerenciar Anos", icon="🗓️"),
-        st.Page("pages/configuracoes.py", title="5.2 ⚙️ Configurações", icon="⚙️"),
+        st.Page("pages/gerenciar_anos.py", title="5.1 - Gerenciar Anos", icon="🗓️"),
+        st.Page("pages/configuracoes.py", title="5.2 - Configurações", icon="⚙️"),
     ],
     "6. 📚 TUTORIAIS": [
-        st.Page("pages/tutoriais.py", title="6.1 📖 Manual do Usuário", icon="📚"),
+        st.Page("pages/tutoriais.py", title="6.1 - Manual do Usuário", icon="📚"),
     ],
 }
 
 # =====================================================================
 # MONTA A NAVEGAÇÃO
 # =====================================================================
-inicio = st.Page(pagina_inicio, title="1. 🏫 Início", icon="🏫", default=True)
+inicio = st.Page(pagina_inicio, title="1 - Início", icon="🏫", default=True)
 
 navegacao = {
     "1. 🏫 INÍCIO": [inicio],
