@@ -16,3 +16,7 @@ data/*.sqlite
 .idea/
 .DS_Store
 Thumbs.db
+# Ambiente e testes
+.env
+.pytest_cache/
+.ruff_cache/

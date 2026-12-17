@@ -1,6 +1,6 @@
-streamlit>=1.32
-sqlalchemy>=2.0
-psycopg2-binary>=2.9
+streamlit>=1.36,<2
+sqlalchemy>=2.0,<3
+psycopg2-binary>=2.9.9
 pandas>=2.0
 ortools>=9.8
 openpyxl>=3.1

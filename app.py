@@ -1,3 +1,4 @@
+import logging
 import streamlit as st
 from sqlalchemy import text
 from core.db import get_engine
@@ -182,8 +183,12 @@ def pagina_inicio():
         engine = get_engine()
         with engine.connect() as conn:
             conn.execute(text("SELECT 1"))
-    except Exception as e:
-        st.error(f"❌ Erro ao conectar no banco: {e}")
+    except Exception:
+        logging.exception("Falha ao conectar ao banco de dados")
+        st.error(
+            "Não foi possível conectar ao banco de dados. "
+            "Verifique a configuração de Secrets e consulte os logs."
+        )
         st.stop()
 
     stats = status_banco()
